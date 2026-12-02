@@ -36,6 +36,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0642-design-search-autocomplete-system/) | Hard |
 | [0666-path-sum-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0666-path-sum-iv/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1236-web-crawler](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1236-web-crawler/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
@@ -99,6 +100,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1086-high-five](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1086-high-five/) | Easy |
 | [1140-stone-game-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1140-stone-game-ii/) | Medium |
 | [1199-minimum-time-to-build-blocks](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1199-minimum-time-to-build-blocks/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
 | [1260-shift-2d-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1260-shift-2d-grid/) | Easy |
@@ -403,6 +405,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AndanteKim/LeetCode_Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1236-web-crawler](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1236-web-crawler/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
@@ -629,6 +632,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1236-web-crawler](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1236-web-crawler/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
@@ -754,6 +758,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1086-high-five](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1086-high-five/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1345-jump-game-iv/) | Hard |
@@ -908,6 +913,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -1022,6 +1028,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0759-employee-free-time](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0759-employee-free-time/) | Hard |
 | [1086-high-five](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1086-high-five/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1340-jump-game-v/) | Hard |
