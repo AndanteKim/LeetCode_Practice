@@ -691,6 +691,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [3838-weighted-word-mapping](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -1117,6 +1118,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [3643-flip-square-submatrix-vertically](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/3643-flip-square-submatrix-vertically/) | Easy |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
