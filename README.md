@@ -55,6 +55,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1740-find-distance-in-a-binary-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1780-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/master/1780-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1858-longest-word-with-all-prefixes](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1858-longest-word-with-all-prefixes/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
@@ -162,6 +163,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [2078-two-furthest-houses-with-different-colors](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2107-number-of-unique-flavors-after-sharing-k-candies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2107-number-of-unique-flavors-after-sharing-k-candies/) | Medium |
 | [2126-destroying-asteroids](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -834,6 +836,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -1374,4 +1377,16 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
