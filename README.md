@@ -10,6 +10,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AndanteKim/LeetCode_Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0536-construct-binary-tree-from-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0666-path-sum-iv/) | Medium |
 | [1257-smallest-common-region](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1257-smallest-common-region/) | Medium |
@@ -33,6 +34,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AndanteKim/LeetCode_Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0536-construct-binary-tree-from-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0642-design-search-autocomplete-system/) | Hard |
 | [0666-path-sum-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0666-path-sum-iv/) | Medium |
@@ -313,6 +315,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0032-longest-valid-parentheses/) | Hard |
+| [0536-construct-binary-tree-from-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -390,6 +393,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AndanteKim/LeetCode_Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0536-construct-binary-tree-from-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0666-path-sum-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0666-path-sum-iv/) | Medium |
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1485-clone-binary-tree-with-random-pointer/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -617,6 +621,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0291-word-pattern-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0291-word-pattern-ii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0320-generalized-abbreviation](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0320-generalized-abbreviation/) | Medium |
+| [0536-construct-binary-tree-from-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0631-design-excel-sum-formula](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0631-design-excel-sum-formula/) | Hard |
 | [0635-design-log-storage-system](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0635-design-log-storage-system/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0642-design-search-autocomplete-system/) | Hard |
