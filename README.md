@@ -172,6 +172,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [2213-longest-substring-of-one-repeating-character](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2355-maximum-number-of-books-you-can-take](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2355-maximum-number-of-books-you-can-take/) | Hard |
 | [2361-minimum-costs-using-the-train-line](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
@@ -668,6 +669,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -794,6 +796,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1980-find-unique-binary-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1980-find-unique-binary-string/) | Medium |
 | [2107-number-of-unique-flavors-after-sharing-k-candies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2107-number-of-unique-flavors-after-sharing-k-candies/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2540-minimum-common-value/) | Easy |
 | [2615-sum-of-distances](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2615-sum-of-distances/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -1186,6 +1189,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | ------- | ------- |
 | [0758-bold-words-in-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0758-bold-words-in-string/) | Medium |
 | [0796-rotate-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3474-lexicographically-smallest-generated-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/3474-lexicographically-smallest-generated-string/) | Hard |
 ## Iterator
 | Problem Name | Difficulty |
