@@ -495,6 +495,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1871-jump-game-vii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1871-jump-game-vii/) | Medium |
 | [1872-stone-game-viii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1872-stone-game-viii/) | Hard |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -690,6 +691,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1980-find-unique-binary-string/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
