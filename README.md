@@ -40,6 +40,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
 | [0642-design-search-autocomplete-system](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0642-design-search-autocomplete-system/) | Hard |
 | [0666-path-sum-iv](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0666-path-sum-iv/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -431,6 +432,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0301-remove-invalid-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AndanteKim/LeetCode_Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0582-kill-process](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0582-kill-process/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -959,6 +961,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0320-generalized-abbreviation](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0320-generalized-abbreviation/) | Medium |
 | [0351-android-unlock-patterns](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0351-android-unlock-patterns/) | Medium |
 | [0465-optimal-account-balancing](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0465-optimal-account-balancing/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0751-ip-to-cidr](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0751-ip-to-cidr/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1009-complement-of-base-10-integer/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -1007,6 +1010,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0788-rotated-digits](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0788-rotated-digits/) | Medium |
 | [0800-similar-rgb-color](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/0800-similar-rgb-color/) | Easy |
 | [0836-rectangle-overlap](https://github.com/AndanteKim/LeetCode_Practice/tree/main/0836-rectangle-overlap/) | Easy |
