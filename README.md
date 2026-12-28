@@ -296,6 +296,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -960,6 +961,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/AndanteKim/LeetCode_Practice/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
