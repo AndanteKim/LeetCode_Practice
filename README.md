@@ -189,6 +189,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [2361-minimum-costs-using-the-train-line](https://github.com/AndanteKim/LeetCode_Practice/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2463-minimum-total-distance-traveled/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2540-minimum-common-value/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2553-separate-the-digits-in-an-array/) | Easy |
@@ -395,6 +396,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1882-process-tasks-using-servers](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1882-process-tasks-using-servers/) | Medium |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3181-find-building-where-alice-and-bob-can-meet](https://github.com/AndanteKim/LeetCode_Practice/tree/master/3181-find-building-where-alice-and-bob-can-meet) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -897,6 +899,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [2076-process-restricted-friend-requests](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -1320,6 +1323,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/3620-network-recovery-pathways/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
