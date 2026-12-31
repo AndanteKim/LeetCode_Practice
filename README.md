@@ -893,6 +893,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0631-design-excel-sum-formula](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0631-design-excel-sum-formula/) | Hard |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
