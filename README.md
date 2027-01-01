@@ -306,6 +306,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [0033-search-in-rotated-sorted-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 | [1064-fixed-point](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1064-fixed-point/) | Easy |
 | [1201-ugly-number-iii](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -1307,6 +1308,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 | [0489-robot-room-cleaner](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Hard/0489-robot-room-cleaner/) | Hard |
 | [1236-web-crawler](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1236-web-crawler/) | Medium |
 ## Counting Sort
