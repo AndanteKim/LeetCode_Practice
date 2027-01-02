@@ -696,6 +696,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1858-longest-word-with-all-prefixes](https://github.com/AndanteKim/LeetCode_Practice/tree/main/1858-longest-word-with-all-prefixes/) | Medium |
@@ -842,6 +843,7 @@ Welcome to Andrew Kim's LeetCode Practice Repository. This repository reflects m
 | [1660-correct-a-binary-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Medium/1980-find-unique-binary-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AndanteKim/LeetCode_Practice/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
